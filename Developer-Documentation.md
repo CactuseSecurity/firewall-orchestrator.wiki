@@ -1,0 +1,1 @@
+* [Database structure](https://github.com/CactuseSecurity/firewall-orchestrator/wiki/Database-structure)
